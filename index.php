@@ -249,7 +249,7 @@ mysqli_query($conn, "
                     'bread'         => 'https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=600&auto=format&fit=crop',
                     'toast'         => 'https://images.unsplash.com/photo-1484723091739-30990a23c4ce?q=80&w=600&auto=format&fit=crop',
 
-                    // ===== DESSERT / KUE =====
+                    // ===== DESSERT / KUE ======
                     'brownies'      => 'https://images.unsplash.com/photo-1606313564200-e75d5e30476c?q=80&w=600&auto=format&fit=crop',
                     'brownis'       => 'https://images.unsplash.com/photo-1606313564200-e75d5e30476c?q=80&w=600&auto=format&fit=crop',
                     'tiramisu'      => 'https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?q=80&w=600&auto=format&fit=crop',
